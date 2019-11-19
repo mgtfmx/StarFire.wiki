@@ -1,8 +1,14 @@
 This github repository contains all files from related projects to StarFire.
 
-1. MiSTer/StarFire affinity (CAD/EDA/CAE)
+1. MiSTer/StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
+   - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
    - Verilog/VHDL
-   - CAD/CAM/CAE files
+     - [FPGBA - GBA on FPGA](https://github.com/RobertPeip/FPGBA)
+   - EDA/CAD/CAM/CAE files
+     - [SDRAM Board Assembly (DIY)](https://github.com/MiSTer-devel/Main_MiSTer/wiki/SDRAM-Board-Assembly-(DIY))
+     - [I/O daughter board](https://github.com/MiSTer-devel/Hardware_MiSTer/tree/master/Addons/IOBoard)
+     - [Hardware addons for MiSTer](https://github.com/MiSTer-devel/Hardware_MiSTer)
+     - [Component (YPbPr, RGsB) Cable](https://github.com/mist-devel/mist-board/wiki/YPbPr_Cable)
    - semiconductors
      - [Potato Semiconductor Corporation](http://www.potatosemi.com/) - GHz 74 Series Logic
 1. FirmWare code
