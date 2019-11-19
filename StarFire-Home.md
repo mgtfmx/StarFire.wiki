@@ -16,3 +16,6 @@ This github repository contains all files from related projects to StarFire.
      - Microchip PolarFire
 1. FirmWare code
 1. Spec sheets
+1. External references
+   - [Disk preservation project](http://diskpreservation.com/)
+   - [Commodore preservation project](http://c64preservation.com/)
