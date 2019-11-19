@@ -1,8 +1,9 @@
 This github repository contains all files from related projects to StarFire.
 
-1. MiSTer/StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
+1. [MiST FPGA](https://github.com/mist-devel/mist-board/wiki)/StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
    - Altera Cyclone III family - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
    - Verilog/VHDL
+     - [MiST source repository](https://github.com/mist-devel/mist-board/tree/master/cores)
      - [FPGBA - GBA on FPGA](https://github.com/RobertPeip/FPGBA)
    - EDA/CAD/CAM/CAE files
      - [SDRAM Board Assembly (DIY)](https://github.com/MiSTer-devel/Main_MiSTer/wiki/SDRAM-Board-Assembly-(DIY))
