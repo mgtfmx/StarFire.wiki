@@ -10,7 +10,7 @@ This github repository contains all files from related projects to StarFire.
      - [Hardware addons for MiSTer](https://github.com/MiSTer-devel/Hardware_MiSTer)
      - [Component (YPbPr, RGsB) Cable](https://github.com/mist-devel/mist-board/wiki/YPbPr_Cable)
    - semiconductors
-     - [6502, 65c02, 65c816](https://github.com/eulusg/StarFire/wiki/MOS-WDC)
+     - [6502, 6507, 65c02, 65c816](https://github.com/eulusg/StarFire/wiki/MOS-WDC)
      - [Potato Semiconductor Corporation](http://www.potatosemi.com/) - GHz 74 Series Logic
      - Altera Cyclone III family - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
      - Microchip PolarFire
