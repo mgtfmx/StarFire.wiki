@@ -1,6 +1,6 @@
 This github repository contains all files from related projects to StarFire.
 
-1. [MiSTer](https://github.com/MiSTer-devel)(Terasic DE10-Nano) / [MiST FPGA](https://github.com/mist-devel/mist-board/wiki) / StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
+1. [MiSTer](https://github.com/MiSTer-devel)(Terasic [DE10-nano](http://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=1046)) / [MiST FPGA](https://github.com/mist-devel/mist-board/wiki) / StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
    - Altera Cyclone III family - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
    - Verilog/VHDL
      - [MiST source repository](https://github.com/mist-devel/mist-board/tree/master/cores)
