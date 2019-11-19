@@ -8,7 +8,7 @@ The MOS/WDC family of MCU includes:
    - [65C02](https://en.wikipedia.org/wiki/WDC_65C02) - The 65C02 is a CMOS version of the NMOS 6502 that was designed by Bill Mensch of the Western Design Center, featuring reduced power consumption, support for much higher clock speeds, new instructions, new addressing modes for some existing instructions, and correction of NMOS errata, such as the ``JMP ($xxFF)`` bug.
    - The MOS Technology **[6591](https://atariage.com/forums/topic/241219-a2600-clone-6591-chip-pinout/?tab=comments#comment-3291842)** and **[6592](https://hackaday.com/2012/04/07/the-teensiest-atari-2600-ever/)** are System on a chip that utilize a complete Atari 2600 in a 48-pin DIP package.
    - 65SC02 - The [Atari Lynx](https://en.wikipedia.org/wiki/Atari_Lynx) used a 4 MHz version of the chip, the 65SC02.
-   - HuC6280 - Hudson HuC62 was a series of custom chip's for the PC-Engine/TurboGrafx-16
+   - [HuC6280](https://en.wikipedia.org/wiki/Hudson_Soft_HuC6280)
 * [65C816](https://en.wikipedia.org/wiki/65C816) - A 16-bit, static-core successor to the 65C02, the core of the [Apple IIGS](https://en.wikipedia.org/wiki/Apple_IIGS) computer and was the basis of the [Ricoh 5A22](https://en.wikipedia.org/wiki/Ricoh_5A22) processor that powered the popular Super Nintendo Entertainment System. 
 
 * Spec sheets
@@ -20,5 +20,5 @@ The MOS/WDC family of MCU includes:
    - Atari 400/800/XL/XE/XEGS
    - Apple IIc+/IIgs
    - Nintendo NES/SNES
-   - Hudson PC-Engine/TurboGraphics
+   - Hudson **HuC6280** was a series of custom chip's for the PC-Engine/TurboGrafx-16, manufactured for Hudson by [Seiko Epson](https://en.wikipedia.org/wiki/Seiko_Epson) and [NEC](https://en.wikipedia.org/wiki/NEC) for the [PC-Engine/SuperGrafx](https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx) and the most notable product using the HuC6280 is NEC's [TurboGrafx-16](https://en.wikipedia.org/wiki/TurboGrafx-16) video game console.
 * External references
