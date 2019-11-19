@@ -1,7 +1,9 @@
 This github repository contains all files from related projects to StarFire.
 
 1. MiSTer/StarFire affinity (CAD/EDA/CAE)
-2. Veriglog/VHDL
-3. FirmWare code
-4. Spec sheets
-5. CAD/CAM/CAE files
+   - Veriglog/VHDL
+   - CAD/CAM/CAE files
+   - semiconductors
+     - [Potato Semiconductor Corporation](http://www.potatosemi.com/) - GHz 74 Series Logic
+1. FirmWare code
+1. Spec sheets
