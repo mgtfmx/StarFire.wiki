@@ -1,7 +1,7 @@
 This github repository contains all files from related projects to StarFire.
 
 1. MiSTer/StarFire affinity ([facebook](https://www.facebook.com/groups/1870135613286506/))
-   - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
+   - Altera Cyclone III family - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
    - Verilog/VHDL
      - [FPGBA - GBA on FPGA](https://github.com/RobertPeip/FPGBA)
    - EDA/CAD/CAM/CAE files
