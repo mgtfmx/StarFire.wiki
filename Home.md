@@ -1,6 +1,10 @@
 # Open HardWare Projects
 
-* [VGAtonic](https://github.com/dqydj/VGAtonic)
+Video Display Controller projects
+* VGA [standards](https://en.wikipedia.org/wiki/Computer_display_standard)
+  - [VGAtonic](https://github.com/dqydj/VGAtonic)
+* [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array)
+
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
