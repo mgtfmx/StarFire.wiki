@@ -14,8 +14,9 @@ This github repository contains all files from related projects to StarFire.
      - [Potato Semiconductor Corporation](http://www.potatosemi.com/) - GHz 74 Series Logic
      - Altera Cyclone III family - [Quartus II Web Edition](http://dl.altera.com/13.1/?edition=web)
      - Microchip PolarFire
-     - [VS23S010](http://www.vlsi.fi/en/products/vs23s010.html) - 1 Mbit Versatile SPI / 8-Bit Parallel Bus SRAM with Video Display Controller. VS23S010 is available in two variants: the fully featured LQFP-48 variant VS23S010D-L, and the memory-only featured Narrow SOIC8 VS23S010D-S which omits video and the 8-bit parallel bus.
-     - [VS23S040](http://www.vlsi.fi/en/products/vs23s040.html) - 4 Mbit Versatile SPI / 8-Bit Parallel Bus SRAM with Video Display Controller - [Datasheet](http://www.vlsi.fi/fileadmin/datasheets/vs23s040.pdf)
+     - [VLSI Solution](http://www.vlsi.fi/) - [Support - Downloads](http://www.vlsi.fi/en/support/download.html)
+       - [VS23S010](http://www.vlsi.fi/en/products/vs23s010.html) - 1 Mbit Versatile SPI / 8-Bit Parallel Bus SRAM with Video Display Controller. VS23S010 is available in two variants: the fully featured LQFP-48 variant VS23S010D-L, and the memory-only featured Narrow SOIC8 VS23S010D-S which omits video and the 8-bit parallel bus.
+       - [VS23S040](http://www.vlsi.fi/en/products/vs23s040.html) - 4 Mbit Versatile SPI / 8-Bit Parallel Bus SRAM with Video Display Controller - [Datasheet](http://www.vlsi.fi/fileadmin/datasheets/vs23s040.pdf)
 1. FirmWare code
 1. Spec sheets
 1. External references
