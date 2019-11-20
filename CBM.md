@@ -1,6 +1,7 @@
 # Commodore Business Machines (CBM)
 
 * [B128 FastBus](http://www.vintagecomputer.net/commodore/B128_FastBus/)
+* [Commodore B Series Tips and Tricks](http://www.vintagecomputer.net/browse_thread.cfm?id=1)
 
 ***
 
