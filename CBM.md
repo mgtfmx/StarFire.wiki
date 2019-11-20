@@ -17,3 +17,4 @@ Commodore Business Machines (CBM) and Commodore Semiconductor Group
   - 2 × 6532 RIOT I/O Chip
   - 1 × 6522 I/O chip
   - Disk system buffer = 4 kB (8 × 2114 SRAM chips) Commodore device number selectable between 8 - 11 (on IC 7H : 6532)
+  - [CBM B 128 with D9090, Serial Bus, 8050 and 1571](https://www.youtube.com/watch?v=jBeFXDWbw8A)
