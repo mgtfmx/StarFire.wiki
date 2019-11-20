@@ -1,5 +1,6 @@
 # Open HardWare Projects
 
+* [VGAtonic](https://github.com/dqydj/VGAtonic)
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
