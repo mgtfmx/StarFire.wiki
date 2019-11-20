@@ -10,3 +10,4 @@ Open HardWare Projects
   - [qmk firmware](http://github.com/qmk/qmk_firmware)
   - [3D models of Chery MX keycaps](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
 * [wasd keyboards](https://www.wasdkeyboards.com/)
+* [Raspberry Pi as Gateway to Internet](http://www.vintagecomputer.net/browse_thread.cfm?id=591)
