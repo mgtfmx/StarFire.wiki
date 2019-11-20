@@ -1,1 +1,12 @@
-Welcome to the StarFire wiki!
+Open HardWare Projects
+
+* [Keystone/Kiira](https://input.club/)
+  - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
+  - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
+* [Basic Soldering Tutorial](https://www.youtube.com/watch?v=Qps9woUGkvI)
+* [PACE Basic Soldering Tutorial](https://youtu.be/vIT4ra6Mo0s?list=PL926EC0F1F93C1837&t=25)
+* [olkb](https://olkb.com/)
+* [QMK Firmware](https://qmk.fm/)
+  - [qmk firmware](http://github.com/qmk/qmk_firmware)
+  - [3D models of Chery MX keycaps](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
+* [wasd keyboards](https://www.wasdkeyboards.com/)
