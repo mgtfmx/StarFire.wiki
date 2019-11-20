@@ -1,4 +1,4 @@
-Open HardWare Projects
+# Open HardWare Projects
 
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
@@ -10,4 +10,7 @@ Open HardWare Projects
   - [qmk firmware](http://github.com/qmk/qmk_firmware)
   - [3D models of Chery MX keycaps](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
 * [wasd keyboards](https://www.wasdkeyboards.com/)
+
+# Embedded Raspberry Pi
+
 * [Raspberry Pi as Gateway to Internet](http://www.vintagecomputer.net/browse_thread.cfm?id=591)
