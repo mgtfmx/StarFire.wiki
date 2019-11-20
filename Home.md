@@ -1,7 +1,7 @@
 # Open HardWare Projects
 
 Video Display Controller projects
-* VGA [standards](https://en.wikipedia.org/wiki/Computer_display_standard)
+* [VGA](https://en.wikipedia.org/wiki/Video_Graphics_Array) [standards](https://en.wikipedia.org/wiki/Computer_display_standard)
   - [VGAtonic](https://github.com/dqydj/VGAtonic)
 * [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array)
 
