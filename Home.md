@@ -5,6 +5,9 @@ Video Display Controller projects
 * [VGA](https://en.wikipedia.org/wiki/Video_Graphics_Array) / [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array) ([standards](https://en.wikipedia.org/wiki/Computer_display_standard))
   - [VGAtonic](https://github.com/dqydj/VGAtonic)
 * [HD](https://en.wikipedia.org/wiki/Graphic_display_resolutions#HD_(1280%C3%97720)) (720p) / [FHD](https://en.wikipedia.org/wiki/Graphic_display_resolutions#FHD_(1920%C3%971080)) (1080p) - 24bpp - 16:9
+* [QHD](https://en.wikipedia.org/wiki/Graphics_display_resolution#QHD_(2560%C3%971440)) (2560×1440) - 24bpp - 16:9
+* [4K UHD](https://en.wikipedia.org/wiki/Ultra-high-definition_television) (3840×2160) - 24bpp - 16:9
+* [8K UHD](https://en.wikipedia.org/wiki/Ultra-high-definition_television) (7680×4320) - 30 - 36bpp - 16:9
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
