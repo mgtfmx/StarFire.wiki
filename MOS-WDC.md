@@ -20,7 +20,7 @@ The MOS/WDC family of MCU includes:
    - Atari 2600, 5200, 7800, Lynx
    - Atari 400/800/XL/XE/XEGS
    - Apple IIc+/IIgs
-   - Nintendo NES/SNES (**NES/SNES**)
+   - Nintendo (**NES/SNES**)
      - [A community of developers of homebrew games and applications for the Nintendo Entertainment System (NES) and Family Computer (Famicom)](http://nesdev.com/) ([wiki](http://wiki.nesdev.com/w/index.php/Nesdev_Wiki)).
      - [2A03 technical reference](https://www.nesdev.com/2A03%20technical%20reference.txt)
    - Hudson **HuC6280** was a series of custom chip's for the **PC-Engine/TurboGrafx-16 - (PCE)**, manufactured for Hudson by [Seiko Epson](https://en.wikipedia.org/wiki/Seiko_Epson) and [NEC](https://en.wikipedia.org/wiki/NEC) for the [PC-Engine/SuperGrafx](https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx) and the most notable product using the HuC6280 is NEC's [TurboGrafx-16](https://en.wikipedia.org/wiki/TurboGrafx-16) video game console.
