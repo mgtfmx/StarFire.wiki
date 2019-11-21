@@ -44,9 +44,7 @@
 * SFD-1001
 
 HD
-* 9060
-* 9090
-* D9060/[D9090](https://en.wikipedia.org/wiki/Commodore_D9060) - The only family of hard drives that Commodore made for both the home and business market - The electronics are identical in the D9090 and the D9060 unit; the only difference is the size of the installed hard drive, with a jumper set to distinguish between 4 or 6 disk heads. Originally intended for the metal-cased PET series of computers, they were also usable with the Commodore 64 and later models with an adapter.
+* 9060/9090 a.k.a. D9060/[D9090](https://en.wikipedia.org/wiki/Commodore_D9060) - The only family of hard drives that Commodore made for both the home and business market - The electronics are identical in the D9090 and the D9060 unit; the only difference is the size of the installed hard drive, with a jumper set to distinguish between 4 or 6 disk heads. Originally intended for the metal-cased PET series of computers, they were also usable with the Commodore 64 and later models with an adapter.
   - 3 × ROM's (Two for CBM DOS communication with host computer, One for SASI communications for Hard Drive formatting- Track & Sector layout, 4 or 6 heads.)
   - 4 or 6 heads is selectable only by a hardware jumper located on the front of the DOS PCB.
   - 2 × MOS 6502 Microprocessors
