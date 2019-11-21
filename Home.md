@@ -1,6 +1,11 @@
 # Open HardWare Projects
 
-[Video Display Controller](https://en.wikipedia.org/wiki/Video_display_controller) projects
+## [Video Display Controller](https://en.wikipedia.org/wiki/Video_display_controller) projects
+
+* [TMS9918](https://segaretro.org/TMS9918)
+
+by resolution
+
 * [XGA](https://en.wikipedia.org/wiki/XGA) / [SVGA](https://en.wikipedia.org/wiki/Super_Video_Graphics_Array)
 * [VGA](https://en.wikipedia.org/wiki/Video_Graphics_Array) / [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array) ([standards](https://en.wikipedia.org/wiki/Computer_display_standard))
   - [VGAtonic](https://github.com/dqydj/VGAtonic)
@@ -8,6 +13,14 @@
 * [QHD](https://en.wikipedia.org/wiki/Graphics_display_resolution#QHD_(2560%C3%971440)) (2560×1440) - 24bpp - 16:9
 * [4K UHD](https://en.wikipedia.org/wiki/Ultra-high-definition_television) (3840×2160) - 24bpp - 16:9
 * [8K UHD](https://en.wikipedia.org/wiki/Ultra-high-definition_television) (7680×4320) - 30 - 36bpp - 16:9
+
+## PSG
+
+* [SN76489](https://segaretro.org/SN76489)
+* [YM2612](https://segaretro.org/YM2612)
+
+## HID (Human Interface Device)
+
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
