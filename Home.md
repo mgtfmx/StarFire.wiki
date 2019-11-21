@@ -1,6 +1,6 @@
 # Open HardWare Projects
 
-Video Display Controller projects
+[Video Display Controller](https://en.wikipedia.org/wiki/Video_display_controller) projects
 * [XGA](https://en.wikipedia.org/wiki/XGA) / [SVGA](https://en.wikipedia.org/wiki/Super_Video_Graphics_Array)
 * [VGA](https://en.wikipedia.org/wiki/Video_Graphics_Array) / [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array) ([standards](https://en.wikipedia.org/wiki/Computer_display_standard))
   - [VGAtonic](https://github.com/dqydj/VGAtonic)
