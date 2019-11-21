@@ -27,7 +27,7 @@ by resolution
 
 ## HID (Human Interface Device)
 
-### Keyboard
+### [Keyboard](https://en.wikipedia.org/wiki/Computer_keyboard)
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
@@ -38,9 +38,12 @@ by resolution
   - [qmk firmware](http://github.com/qmk/qmk_firmware)
   - [3D models of Chery MX keycaps](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
 * [wasd keyboards](https://www.wasdkeyboards.com/)
+
 ### Paddles
 * [Atari 2600 Paddle Controller Reloaded](https://hackaday.io/project/8379-atari-2600-paddle-controller-reloaded) [Gallery](https://hackaday.io/project/8379/gallery#6c22bd1d997e20c0ba68204181c106db)
 * [Atari 5200 Custom Controller Build](https://hackaday.io/project/1021-atari-5200-custom-controller-build)
+
+### [Light gun](https://en.wikipedia.org/wiki/Light_gun)
 
 # Embedded Raspberry Pi
 
