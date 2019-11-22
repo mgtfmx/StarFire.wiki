@@ -28,6 +28,7 @@ by resolution
 ## HID (Human Interface Device)
 
 ### [Keyboard](https://en.wikipedia.org/wiki/Computer_keyboard)
+* [OPTICAL KEYBOARDS HAVE US EXAMINING TYPING AT LIGHT SPEED-ISH](https://hackaday.com/2019/11/18/optical-keyboards-have-us-examining-typing-at-light-speed-ish/)
 * [Keystone/Kiira](https://input.club/)
   - [Input Club and Kiibohd related projects](https://github.com/kiibohd)
   - [Infinity 60% build guide](https://input.club/devices/infinity-keyboard/infinity-60-build-guide/)
