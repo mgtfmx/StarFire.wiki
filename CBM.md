@@ -1,5 +1,8 @@
 # Commodore Business Machines (CBM)
 
+* [Serial Port](https://www.c64-wiki.com/wiki/Serial_Port)
+* [IEC Dissected](http://www.zimmers.net/anonftp/pub/cbm/programming/serial-bus.pdf)
+* [How The VIC/64 Serial Bus Works by Jim Butterfield](https://groups.google.com/forum/#!msg/comp.sys.cbm/e4qxrtt5RP0/0q1EVUkV8moJ)
 * [B128 FastBus](http://www.vintagecomputer.net/commodore/B128_FastBus/)
 * [Commodore B Series Tips and Tricks](http://www.vintagecomputer.net/browse_thread.cfm?id=1)
 
@@ -54,4 +57,11 @@ HD
   - [CBM B 128 with D9090, Serial Bus, 8050 and 1571](https://www.youtube.com/watch?v=jBeFXDWbw8A)
 
 ***
+
 # Commodore Semiconductor Group (CSG)
+
+***
+
+# Communities and Enthusiasts
+
+* [New C64c Cases Available](http://c64os.com/post/newc64casesavailable)
