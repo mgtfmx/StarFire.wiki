@@ -38,12 +38,27 @@ by resolution
   - [qmk firmware](http://github.com/qmk/qmk_firmware)
   - [3D models of Chery MX keycaps](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
 * [wasd keyboards](https://www.wasdkeyboards.com/)
+### [Keypad](https://en.wikipedia.org/wiki/Gaming_keypad)
 
-### Paddles
+### [Mouse](https://en.wikipedia.org/wiki/Computer_mouse)
+
+### [Trackball](https://en.wikipedia.org/wiki/Trackball)
+
+### [Arcade controller](https://en.wikipedia.org/wiki/Arcade_controller)
+
+### [Joystick](https://en.wikipedia.org/wiki/Joystick)
+
+### [Gamepad](https://en.wikipedia.org/wiki/Gamepad)
+
+### [Paddle](https://en.wikipedia.org/wiki/Paddle_(game_controller))
 * [Atari 2600 Paddle Controller Reloaded](https://hackaday.io/project/8379-atari-2600-paddle-controller-reloaded) [Gallery](https://hackaday.io/project/8379/gallery#6c22bd1d997e20c0ba68204181c106db)
 * [Atari 5200 Custom Controller Build](https://hackaday.io/project/1021-atari-5200-custom-controller-build)
 
 ### [Light gun](https://en.wikipedia.org/wiki/Light_gun)
+
+### [Dance pad](https://en.wikipedia.org/wiki/Dance_pad)
+
+### [Balance board](https://en.wikipedia.org/wiki/Balance_board)
 
 # Embedded Raspberry Pi
 
