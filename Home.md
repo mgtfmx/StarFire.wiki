@@ -60,7 +60,3 @@ by resolution
 ### [Dance pad](https://en.wikipedia.org/wiki/Dance_pad)
 
 ### [Balance board](https://en.wikipedia.org/wiki/Balance_board)
-
-# Embedded Raspberry Pi
-
-* [Raspberry Pi as Gateway to Internet](http://www.vintagecomputer.net/browse_thread.cfm?id=591)
