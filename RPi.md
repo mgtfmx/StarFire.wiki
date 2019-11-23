@@ -16,4 +16,7 @@
 
 # RPi compatible
 
-* [ODROID/HardKernel](https://www.hardkernel.com/)
+* [ODROID](https://www.hardkernel.com/) by HardKernel
+  - [Wiki](https://wiki.odroid.com/)
+  - [ODROID Magazine](https://magazine.odroid.com/)
+  - [Forum](https://forum.odroid.com/)
