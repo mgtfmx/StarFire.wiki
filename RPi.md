@@ -13,3 +13,7 @@
 
 * [Raspberry Pi as Gateway to Internet](http://www.vintagecomputer.net/browse_thread.cfm?id=591)
 * [Pi1541](https://cbm-pi1541.firebaseapp.com/) - Pi1541 is a real-time, cycle exact, Commodore 1541 disk drive emulator that can run on a Raspberry Pi 3B, 3B+ or 3A+.
+
+# RPi compatible
+
+* [ODROID/HardKernel](https://www.hardkernel.com/)
