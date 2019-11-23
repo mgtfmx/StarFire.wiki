@@ -8,6 +8,15 @@
 # Arcade
 
 * [RetroPie](https://retropie.org.uk/)
+  - [Amiga](https://github.com/RetroPie/RetroPie-Setup/wiki/Amiga)
+  - [Atari ST/STE/TT/Falcon](https://github.com/RetroPie/RetroPie-Setup/wiki/Atari-ST-STE-TT-Falcon)
+  - [Playstation-1](https://github.com/RetroPie/RetroPie-Setup/wiki/Playstation-1)
+  - [Mega Drive/Genesis](https://github.com/RetroPie/RetroPie-Setup/wiki/Mega-Drive-Genesis)
+  - [NeoGeo](https://github.com/RetroPie/RetroPie-Setup/wiki/Neo-Geo)
+  - [Nintendo 64](https://github.com/RetroPie/RetroPie-Setup/wiki/Nintendo-64)
+  - [PC Engine/TurboGrafx-16](https://github.com/RetroPie/RetroPie-Setup/wiki/PC-Engine)
+  - [PC-FX](https://github.com/RetroPie/RetroPie-Setup/wiki/PC-FX)
+  - [Sharp X68000](https://github.com/RetroPie/RetroPie-Setup/wiki/Sharp-X68000)
 
 # Embedded Raspberry Pi
 
