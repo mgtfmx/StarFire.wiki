@@ -17,8 +17,3 @@
 * [Atari 2600 Bankswitch Cartridge](https://hackaday.io/project/12961-atari-2600-bankswitch-cartridge)
 
 ## [Video Display Controller](https://en.wikipedia.org/wiki/Video_display_controller) projects
-
-## PSG
-
-* [SN76489](https://segaretro.org/SN76489)
-* [YM2612](https://segaretro.org/YM2612)
