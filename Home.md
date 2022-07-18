@@ -21,15 +21,14 @@
 **Video Display Processor**
 * [TMS9918](https://segaretro.org/TMS9918)
 * [Yamaha](https://en.wikipedia.org/wiki/List_of_Yamaha_Corporation_products)
-  * YM2217 - used in SG-1000 II
-  * YM2220 - used in some MSX machines.
-  * V9938 — MSX-Video chip, adopted by MSX2 (1985) standard.
-  * V9958 — MSX-Video chip, adopted by MSX2+ & MSX TurboR standards.
-  * [[https://www.msx.org/wiki/Yamaha_V9990|V9990]] — used in Graphics9000 extension for MSX (1994) - FIXME - Merge with [Neo Geo MVS - VDP](https://en.wikipedia.org/wiki/Neo_Geo_(system))
-  * YM2602 — used in Sega Master System (1985)
-  * YM7101 — used in Sega Genesis (1988)
+  - YM2217 - used in SG-1000 II
+  - YM2220 - used in some MSX machines.
+  - V9938 — MSX-Video chip, adopted by MSX2 (1985) standard.
+  - V9958 — MSX-Video chip, adopted by MSX2+ & MSX TurboR standards.
+  - [V9990](https://www.msx.org/wiki/Yamaha_V9990) — used in Graphics9000 extension for MSX (1994) - FIXME - Merge with [Neo Geo MVS - VDP](https://en.wikipedia.org/wiki/Neo_Geo_(system))
+  - YM2602 — used in Sega Master System (1985)
+  - YM7101 — used in Sega Genesis (1988)
 by resolution
-
 * [XGA](https://en.wikipedia.org/wiki/XGA) / [SVGA](https://en.wikipedia.org/wiki/Super_Video_Graphics_Array)
 * [VGA](https://en.wikipedia.org/wiki/Video_Graphics_Array) / [QVGA](https://en.wikipedia.org/wiki/Quarter_Video_Graphics_Array) ([standards](https://en.wikipedia.org/wiki/Computer_display_standard))
   - [VGAtonic](https://github.com/dqydj/VGAtonic)
