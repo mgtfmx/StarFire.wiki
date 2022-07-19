@@ -4,7 +4,7 @@ The MSX is an attempt to standarize 8-bit home computers widely spread in Japan,
 
 ## SymbOS
 
-* [http://www.symbos.de/](SymbOS) - SYmbiosis Multitasking Based Operating System
+* [SymbOS](http://www.symbos.de/) - SYmbiosis Multitasking Based Operating System
 
 
 ## CP/M
