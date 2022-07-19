@@ -3,7 +3,7 @@
 * [SN76489](https://segaretro.org/SN76489)
 * [YM2612](https://segaretro.org/YM2612)
 
-**[[https://en.wikipedia.org/wiki/Programmable_sound_generator|Programmable Sound Generator]]**
+* [Programmable Sound Generator](https://en.wikipedia.org/wiki/Programmable_sound_generator)
 
 * Yamaha
   * AY-3-8910
