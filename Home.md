@@ -10,7 +10,7 @@ The MSX is an attempt to standarize 8-bit home computers widely spread in Japan,
 ## CP/M
 ## Emulators
 
-* [OpenMSX](https://en.wikipedia.org/wiki/OpenMSX)
+* [OpenMSX](https://openmsx.org/) [github](https://github.com/openMSX/openMSX) [wikipedia](https://en.wikipedia.org/wiki/OpenMSX)
 
 * [C-BIOS](http://cbios.sourceforge.net/) is a BIOS compatible with the MSX BIOS. [archive](https://web.archive.org/web/20101019052640/http://cbios.sourceforge.net/)
 
