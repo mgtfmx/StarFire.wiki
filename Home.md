@@ -3,8 +3,14 @@
 The MSX is an attempt to standarize 8-bit home computers widely spread in Japan, it accomplished the task and it's one of the most popular 8-bit computers in Japan, Korea and other asian countries. We will use it as reference for z80 computer.
 
 ## SymbOS
+
+* [http://www.symbos.de/](SymbOS) - SYmbiosis Multitasking Based Operating System
+
+
 ## CP/M
 ## Emulators
+
+* [OpenMSX](https://en.wikipedia.org/wiki/OpenMSX)
 
 * [C-BIOS](http://cbios.sourceforge.net/) is a BIOS compatible with the MSX BIOS. [archive](https://web.archive.org/web/20101019052640/http://cbios.sourceforge.net/)
 
