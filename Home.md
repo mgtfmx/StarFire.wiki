@@ -1,4 +1,19 @@
-## Cartridge
+# MSX
+
+The MSX is an attempt to standarize 8-bit home computers widely spread in Japan, it accomplished the task and it's one of the most popular 8-bit computers in Japan, Korea and other asian countries. We will use it as reference for z80 computer.
+
+* [C-BIOS](http://cbios.sourceforge.net/) is a BIOS compatible with the MSX BIOS.
+
+
+
+## External references
+
+* [MSX4LL](https://msxall.com/)
+* [MSX.org](https://www.msx.org/wiki/)
+  * [wiki](https://www.msx.org/wiki/)
+  * [MSX-DOS 1](https://www.msx.org/wiki/MSX-DOS_1) [Programming](https://www.msx.org/wiki/MSX-DOS_1_Programming)
+
+# Cartridge
 
 * [Atari 7800 Cartridge Reproduction Start to Finish](https://hackaday.io/project/1018-atari-7800-cartridge-reproduction-start-to-finish)
 * [ESP2600: Atari 2600 Wi-Fi cartridge emulator](https://hackaday.io/project/12962-esp2600-atari-2600-wi-fi-cartridge-emulator)
